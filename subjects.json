@@ -12,7 +12,7 @@
     {
       "code": "IT102",
       "title": "Database",
-      "units": 3,
+      "units": 1,
       "schedule": {
         "day": "Tuesday",
         "time": "9:00 AM"
@@ -21,7 +21,7 @@
     {
       "code": "IT103",
       "title": "Networking",
-      "units": 3,
+      "units": 2,
       "schedule": {
         "day": "Wednesday",
         "time": "10:00 AM"
