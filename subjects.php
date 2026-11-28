@@ -1,5 +1,5 @@
 <?php
-$data = json_decode(file_get_contents('subjects.json'), true);
+$data = json_decode(file_get_contents(__DIR__ . '/subjects.json'), true);
 
 if ($data === null) {
     die('Invalid JSON file: ' . json_last_error_msg());
