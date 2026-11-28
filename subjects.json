@@ -1,0 +1,49 @@
+{
+  "subjects": [
+    {
+      "code": "IT101",
+      "title": "Programming",
+      "units": 3,
+      "schedule": {
+        "day": "Monday",
+        "time": "8:00 AM"
+      }
+    },
+    {
+      "code": "IT102",
+      "title": "Database",
+      "units": 3,
+      "schedule": {
+        "day": "Tuesday",
+        "time": "9:00 AM"
+      }
+    },
+    {
+      "code": "IT103",
+      "title": "Networking",
+      "units": 3,
+      "schedule": {
+        "day": "Wednesday",
+        "time": "10:00 AM"
+      }
+    },
+    {
+      "code": "IT104",
+      "title": "Web Development",
+      "units": 2,
+      "schedule": {
+        "day": "Thursday",
+        "time": "1:00 PM"
+      }
+    },
+    {
+      "code": "IT105",
+      "title": "Computer Systems",
+      "units": 3,
+      "schedule": {
+        "day": "Friday",
+        "time": "2:00 PM"
+      }
+    }
+  ]
+}
