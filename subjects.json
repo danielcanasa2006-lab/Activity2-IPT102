@@ -12,7 +12,7 @@
     {
       "code": "IT102",
       "title": "Database",
-      "units": 1,
+      "units": 3,
       "schedule": {
         "day": "Tuesday",
         "time": "9:00 AM"
@@ -39,7 +39,7 @@
     {
       "code": "IT105",
       "title": "Computer Systems",
-      "units": 2,
+      "units": 3,
       "schedule": {
         "day": "Friday",
         "time": "2:00 PM"
